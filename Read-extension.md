@@ -53,6 +53,15 @@ foreach(var id in connection.Read<int>("select id from table"))
 }
 ```
 
+Iterate a two value tuples `int` and `string` example:
+
+```csharp
+foreach(var (id, name) in connection.Read<int>("select id, name from table"))
+{
+    // do something with id and name ...
+}
+```
+
 Build a dictionary from `int` and `string` values example:
 
 ```csharp
@@ -65,15 +74,15 @@ var dictionary = connection.Read<int, string>("select id, name from table").ToDi
 
 Expression `ToDictionary` triggers the actual execution and the enumeration.
 
-Create a named tuples enumeration example:
+Create a named tuples enumeration and get the highest birth value example:
 
 ```csharp
+using System.Linq;
+
+//...
 IEnumerable<(int id, string name, DateTime birth)> results = connection.Read<int, string, DateTime>("select id, name, birth from table");
 //...
-foreach(var (id, name, birth) in results)
-{
-    // do something with id, name, and birth...
-}
+var maxBirth = results.Max(t => t.birth);
 ```
 
 Important notes:
