@@ -43,8 +43,6 @@ public static (T1, T2, T3, T4) Single<T1, T2, T3, T4>(this DbConnection connecti
 //
 ```
 
-Read a single value with the type defined by the generic parameters example:
-
 Read a single `int` value example:
 
 ```csharp
