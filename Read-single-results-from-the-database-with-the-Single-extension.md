@@ -2,20 +2,9 @@
 
 `Single` will execute SQL command and return tuples from a single row.
 
-Signatures:
-
-```csharp
-public static (string name, object value)[] Single(this DbConnection connection, string command);
-public static T Single<T>(this DbConnection connection, string command);
-public static (T1, T2) Single<T1, T2>(this DbConnection connection, string command);
-public static (T1, T2, T3) Single<T1, T2, T3>(this DbConnection connection, string command);
-public static (T1, T2, T3, T4) Single<T1, T2, T3, T4>(this DbConnection connection, string command);
-//
-//... overload versions up to a maximum of 12 tuples:
-//
-```
-
 ### Non-generic version:
+
+Signature:
 
 ```csharp
 public static (string name, object value)[] Single(this DbConnection connection, string command);
@@ -33,6 +22,7 @@ var (name, value) = values[0];
 Important notes:
 
 > If the SQL query doesn't return any result, the array will be zero length.
+
 > All database nulls are automatically converted to `null` where applicable.
 
 ### Generic versions:
@@ -41,15 +31,19 @@ Signatures:
 
 ```csharp
 public static T Single<T>(this DbConnection connection, string command);
+
 public static (T1, T2) Single<T1, T2>(this DbConnection connection, string command);
+
 public static (T1, T2, T3) Single<T1, T2, T3>(this DbConnection connection, string command);
+
 public static (T1, T2, T3, T4) Single<T1, T2, T3, T4>(this DbConnection connection, string command);
+
 //
 //... overload versions up to a maximum of 12 tuples:
 //
 ```
 
-Return a single value or a tuple with the type defined by generic parameters.
+Read a single value with the type defined by the generic parameters example:
 
 Read a single `int` value example:
 
@@ -72,4 +66,5 @@ var (id, name, birth) = connection.Single<int, string, DateTime>("select id, nam
 Important notes:
 
 > If the SQL query doesn't return any result, values will have a `default` value.
+
 > All database nulls are automatically converted to `null` where applicable.
