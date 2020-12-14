@@ -56,7 +56,7 @@ foreach(var id in connection.Read<int>("select id from table"))
 Iterate a two value tuples `int` and `string` example:
 
 ```csharp
-foreach(var (id, name) in connection.Read<int>("select id, name from table"))
+foreach(var (id, name) in connection.Read<int, string>("select id, name from table"))
 {
     // do something with id and name ...
 }
