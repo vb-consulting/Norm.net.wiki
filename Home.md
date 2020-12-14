@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Install the package into your project:
+1) ### Install the package into your project:
 
 ```txt
 > dotnet add package Norm.net
@@ -14,7 +14,7 @@ The package is lightweight and it doesn't have any additional dependencies.
 using Norm;
 ```
 
-### 1) Initialize your database connection as you normally do, nothing special in this step. 
+### 2) Initialize your database connection as you normally do, nothing special in this step. 
 
 Connection object is object derived from `System.Data.Common.DbConnection` base class. 
 
@@ -22,7 +22,7 @@ For example, that includes `SqlConnection` for SQL Server, `NpgsqlConnection` fo
 
 Connection object can be created and disposed on spot or injected, the same way as you normally do, no changes required here.
 
-### 2) Start using connection object extensions:
+### 3) Start using connection object extensions:
 
 - [`Execute`](https://github.com/vb-consulting/Norm.net/wiki/Executing-SQL-commands-with-the-Execute-extension) - executes SQL command.
 - [`Single`](https://github.com/vb-consulting/Norm.net/wiki/Read-single-results-from-the-database-with-the-Single-extension) - executes SQL command and returns value or values from a single row. 
