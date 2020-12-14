@@ -1,6 +1,6 @@
 ## Getting Started
 
-1) ### Install the package into your project:
+### 1) Install the package into your project:
 
 ```txt
 > dotnet add package Norm.net
