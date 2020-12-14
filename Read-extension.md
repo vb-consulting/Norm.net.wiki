@@ -26,7 +26,7 @@ using System.Linq;
 var list = connection.Read("select value from table").Select(t => t.value).ToList();
 ```
 
-Expressions `Select(t => t.value)` creates a single value projection and `ToList()` generates a list.
+Expressions `Select(t => t.value)` creates a single value projection and `ToList()` triggers the actual execution and the enumeration and generates a list.
 
 ### Generic versions:
 
