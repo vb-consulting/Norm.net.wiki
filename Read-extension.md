@@ -68,7 +68,7 @@ Expression `ToDictionary` triggers the actual execution and the enumeration.
 Create a named tuples enumeration example:
 
 ```csharp
-var IEnumerable<(int id, string name, DateTime birth)> results = connection.Read<int, string, DateTime>("select id, name, birth from table");
+IEnumerable<(int id, string name, DateTime birth)> results = connection.Read<int, string, DateTime>("select id, name, birth from table");
 //...
 foreach(var (id, name, birth) in results)
 {
