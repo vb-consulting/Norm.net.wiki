@@ -26,6 +26,6 @@ Connection object can be created and disposed on spot or injected, the same way 
 
 - [`Execute`](https://github.com/vb-consulting/Norm.net/wiki/Execute-extension) - executes SQL command.
 - [`Single`](https://github.com/vb-consulting/Norm.net/wiki/Single-extension) - executes SQL command and returns value or values from a single row. 
-- `Read` - executes SQL command and generates an iterator for returned tuples.
+- [`Read`](https://github.com/vb-consulting/Norm.net/wiki/Read-extension) - executes SQL command and generates an iterator for returned tuples.
 - `Query` - executes SQL command and generates an iterator for values mapped to instances (`class` or `record`)
 
