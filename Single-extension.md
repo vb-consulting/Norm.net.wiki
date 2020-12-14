@@ -23,7 +23,7 @@ Important notes:
 
 > If the SQL query doesn't return any result, the array will be zero length.
 
-> All database nulls are automatically converted to `null` where applicable.
+> All database nulls are automatically converted to `null`.
 
 ### Generic versions:
 
@@ -65,4 +65,4 @@ Important notes:
 
 > If the SQL query doesn't return any result, values will have a `default` value.
 
-> All database nulls are automatically converted to `null` where applicable.
+> All database nulls are automatically converted to `null` where applicable. Use nullable types to avoid errors. For example `DateTime?` or `bool?`.
