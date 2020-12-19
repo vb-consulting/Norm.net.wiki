@@ -8,3 +8,4 @@
 * [6. Working with array types](https://github.com/vb-consulting/Norm.net/wiki/6.-Working-with-array-types)
 * [7. Working with parameters](https://github.com/vb-consulting/Norm.net/wiki/7.-Working-with-parameters)
 * [8. Asynchronous programming](https://github.com/vb-consulting/Norm.net/wiki/8.-Asynchronous-programming)
+* [9. Utility extensions](https://github.com/vb-consulting/Norm.net/wiki/9.-Utility-extensions)
